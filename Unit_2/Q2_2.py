@@ -1,5 +1,5 @@
-# Name: Udit Narayan Mohanty
-# Roll Number: RU-25-11547
+# Name: Nitesh Kumar Verma
+# Roll Number: RU-25-11775
 # Unit: 2 | Question: 2.2
 
 operations = 0
